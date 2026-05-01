@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Diseño Responsivo - Ejercicio 8</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f9; }
+        
+        nav { background-color: #2c3e50; padding: 15px 0; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+        nav a:hover { color: #3498db; }
+
+        .contenedor { padding: 40px; max-width: 1000px; margin: auto; }
+        h1 { color: #2c3e50; text-align: center; margin-bottom: 30px;}
+
+        /* Estructura para pantallas de escritorio (Columnas al lado de la otra) */
+        .fila {
+            display: flex;
+            gap: 20px;
+        }
+        .columna {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            flex: 1; /* Ambas columnas toman el mismo ancho */
+        }
+
+        /* EL REQUISITO DEL PROFESOR: Media Query para Móviles */
+        /* Cuando la pantalla sea menor a 768px (tamaño tablet/celular), las columnas se apilan */
+        @media (max-width: 768px) {
+            .fila {
+                flex-direction: column; /* Apila las columnas una sobre otra */
+            }
+            nav a {
+                display: block; /* Pone los enlaces del menú uno debajo del otro */
+                margin: 10px 0;
+            }
+        }
+
+        .btn-volver { display: block; text-align: center; margin-top: 30px; color: #3498db; text-decoration: none; font-weight: bold;}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Sobre Mí</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+        <h1>Prueba de Responsividad</h1>
+        <p style="text-align: center; margin-bottom: 40px;">Si abres esta página en una computadora, verás dos cuadros uno al lado del otro. Si achicas la ventana de tu navegador (simulando un celular), los cuadros se pondrán uno debajo del otro gracias a las Media Queries.</p>
+
+        <div class="fila">
+            <div class="columna">
+                <h2>Programación Estructurada</h2>
+                <p>Manejo de lenguajes como Java para el desarrollo de sistemas robustos e implementación de bases de datos relacionales.</p>
+            </div>
+            <div class="columna">
+                <h2>Servidores de Juegos</h2>
+                <p>Experiencia en configuración avanzada de servidores, balanceo de estadísticas de jugadores y gestión de mods comunitarios.</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="btn-volver">← Volver al Menú Principal</a>
+    </div>
+
+</body>
+</html>

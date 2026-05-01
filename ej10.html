@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Completa - Ejercicio 10</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            background-color: #f4f4f9; 
+        }
+
+        /* Estructura general de la página usando Grid */
+        .contenedor-grid {
+            display: grid;
+            grid-template-columns: 3fr 1fr; /* Contenido ocupa 3 partes, Sidebar 1 parte */
+            grid-template-areas: 
+                "header header"
+                "main sidebar"
+                "footer footer";
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* Estilos de cada sección */
+        header {
+            grid-area: header;
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        main {
+            grid-area: main;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        aside {
+            grid-area: sidebar;
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            grid-area: footer;
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        h1, h2 { color: #2c3e50; }
+        header h1 { color: white; margin: 0;}
+        .aside-caja { background: white; padding: 15px; margin-bottom: 15px; border-radius: 5px; border-left: 4px solid #3498db;}
+        
+        .btn-volver { display: inline-block; margin-top: 20px; background: #3498db; color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px;}
+        .btn-volver:hover { background: #2980b9; }
+
+        /* Hacerlo responsivo para móviles (una sola columna) */
+        @media (max-width: 768px) {
+            .contenedor-grid {
+                grid-template-columns: 1fr;
+                grid-template-areas: 
+                    "header"
+                    "main"
+                    "sidebar"
+                    "footer";
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-grid">
+        
+        <!-- Encabezado -->
+        <header>
+            <h1>Perfil Profesional Integral</h1>
+            <p>Diseño de página completa con estructura Grid</p>
+        </header>
+
+        <!-- Contenido Principal -->
+        <main>
+            <h2>Sobre mi Desarrollo</h2>
+            <p>Como estudiante de ingeniería en sistemas inteligentes, he enfocado mis esfuerzos en dominar lenguajes de programación estructurada, particularmente en entornos de desarrollo de software corporativo.</p>
+            <p>Uno de mis mayores logros ha sido la integración de operaciones CRUD mediante Java, interactuando directamente con bases de datos MySQL para garantizar la persistencia de datos de manera eficiente.</p>
+            
+            <a href="index.html" class="btn-volver">← Volver al Menú Principal</a>
+        </main>
+
+        <!-- Barra Lateral (Sidebar) -->
+        <aside>
+            <h2>Mis Habilidades</h2>
+            <div class="aside-caja">
+                <strong>Base de Datos</strong><br>MySQL / Java
+            </div>
+            <div class="aside-caja">
+                <strong>Audiovisual</strong><br>Adobe Premiere Pro
+            </div>
+            <div class="aside-caja">
+                <strong>Administración</strong><br>Servidores y Mods
+            </div>
+        </aside>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>&copy; 2026 Robinson Bonilla. Tarea de Programación Web.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

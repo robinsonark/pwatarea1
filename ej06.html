@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Diseño de Caja y Slider - Ejercicio 6</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; display: flex; flex-direction: column; align-items: center;}
+        
+        /* El profesor pide: Caja con borde, fondo coloreado y texto centrado */
+        .caja-principal {
+            background-color: #e8f8f5;
+            border: 4px solid #1abc9c;
+            border-radius: 15px;
+            padding: 30px;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 { color: #16a085; }
+
+        /* Estructura del Slider puro en CSS */
+        .slider-contenedor {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 2px solid #bdc3c7;
+            position: relative;
+        }
+
+        .slider-pistas {
+            display: flex;
+            width: 300%; /* Porque son 3 "diapositivas" */
+            animation: deslizar 9s infinite; /* Animación de 9 segundos infinita */
+        }
+
+        .slide {
+            width: 33.33%; /* Ocupa 1/3 de la pista total */
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        /* Colores para las diferentes diapositivas del slider */
+        .slide:nth-child(1) { background-color: #3498db; }
+        .slide:nth-child(2) { background-color: #e74c3c; }
+        .slide:nth-child(3) { background-color: #9b59b6; }
+
+        /* Animación para que se mueva solo */
+        @keyframes deslizar {
+            0%, 20% { transform: translateX(0); }
+            33%, 53% { transform: translateX(-33.33%); }
+            66%, 86% { transform: translateX(-66.66%); }
+            100% { transform: translateX(0); }
+        }
+
+        .btn-volver { display: block; margin-top: 30px; text-decoration: none; color: #34495e; font-weight: bold;}
+    </style>
+</head>
+<body>
+    
+    <div class="caja-principal">
+        <h1>Caja de Presentación</h1>
+        <p>Este texto está perfectamente centrado dentro de una caja con borde personalizado y fondo de color, tal como se solicitó en el ejercicio.</p>
+        
+        <!-- Aquí empieza el Slider -->
+        <div class="slider-contenedor">
+            <div class="slider-pistas">
+                <div class="slide">Desarrollo Java</div>
+                <div class="slide">Edición de Video</div>
+                <div class="slide">Gestión de Servidores</div>
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html" class="btn-volver">← Volver al Menú Principal</a>
+
+</body>
+</html>

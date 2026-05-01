@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Barra de Navegación - Ejercicio 7</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f9; }
+        
+        /* El profesor pide: Barra de navegación horizontal */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 1.1em;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        /* El profesor pide: Cambiar de color al hacer clic (:active) y al pasar el mouse (:hover) */
+        nav a:hover {
+            background-color: #34495e;
+        }
+        nav a:active {
+            color: #f1c40f; /* Se pondrá amarillo al momento de hacer clic */
+            background-color: black;
+        }
+
+        /* Contenido para poder navegar internamente */
+        .contenido { padding: 40px; max-width: 800px; margin: auto; }
+.seccion { padding-top: 80px; margin-bottom: 80px; min-height: 50vh; }        
+        h1, h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;}
+        .btn-volver { display: block; text-align: center; padding: 20px;}
+    </style>
+</head>
+<body>
+
+    <!-- Menú de navegación horizontal -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="https://github.com/robinsonark" target="_blank">Mi GitHub (Externo)</a>
+    </nav>
+
+    <div class="contenido">
+        
+        <div id="inicio" class="seccion">
+            <h1>Bienvenido a mi Perfil</h1>
+            <p>Haz clic en los enlaces de la barra superior para navegar por esta página. Podrás ver cómo cambian de color justo al momento de presionarlos.</p>
+        </div>
+
+        <div id="estudios" class="seccion">
+            <h2>Mis Estudios</h2>
+            <p>Soy estudiante universitario con un fuerte enfoque en el desarrollo de software estructurado y sistemas inteligentes.</p>
+        </div>
+
+        <div id="experiencia" class="seccion">
+            <h2>Mi Experiencia</h2>
+            <p>He desarrollado proyectos prácticos implementando operaciones CRUD y gestionando bases de datos usando Java y MySQL. Además, manejo herramientas de postproducción audiovisual como Adobe Premiere Pro para proyectos académicos.</p>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="btn-volver">← Volver al Menú Principal</a>
+
+</body>
+</html>
